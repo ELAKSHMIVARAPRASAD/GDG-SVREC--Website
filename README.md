@@ -35,7 +35,3 @@ npm start
 ```
 
 `npm start` serves the production frontend from `dist`. For a hosted deployment, use a Node.js host that supports a persistent writable filesystem for the app's local data. GitHub Pages alone cannot run the Express API, authentication, or data storage.
-
-## GitHub checks
-
-GitHub Actions runs the TypeScript check and production build on pushes and pull requests.
